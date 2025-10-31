@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Oleksandr Kurochka",
+    "email": "oleksandr@example.com",
+    "role": "customer"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Harmeet Singh",
+    "email": "harmeet@example.com",
+    "role": "practitioner"
+  }
+]

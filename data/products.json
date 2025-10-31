@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Dermatology Consultation",
+    "category": "Appointment",
+    "price": 120.0
+  },
+  {
+    "id": 2,
+    "name": "General Checkup",
+    "category": "Appointment",
+    "price": 80.0
+  }
+]
